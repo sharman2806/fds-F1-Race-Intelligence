@@ -1,0 +1,177 @@
+round,race_name,circuit,driver_name,team,actual_position,laps,points,status
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Max Verstappen,Red Bull Racing,1.0,55,25,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Kimi Antonelli,Mercedes,2.0,55,18,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Lewis Hamilton,Ferrari,3.0,55,15,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Charles Leclerc,Ferrari,4.0,55,12,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Isack Hadjar,Red Bull Racing,5.0,55,10,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Oscar Piastri,McLaren,6.0,55,8,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Liam Lawson,Racing Bulls,7.0,55,6,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Fernando Alonso,Aston Martin,8.0,55,4,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Lando Norris,McLaren,9.0,55,2,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Arvid Lindblad,Racing Bulls,10.0,55,1,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Nico Hulkenberg,Audi,11.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Lance Stroll,Aston Martin,12.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Franco Colapinto,Alpine,13.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Oliver Bearman,Haas F1 Team,14.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Esteban Ocon,Haas F1 Team,15.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Pierre Gasly,Alpine,16.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Carlos Sainz,Williams,17.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Gabriel Bortoleto,Audi,18.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Sergio Perez,Cadillac,19.0,55,0,Finished
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",George Russell,Mercedes,20.0,49,0,DNF
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Alexander Albon,Williams,,41,0,DNF
+16,Bahrain Grand Prix,"Sepang International Circuit, Malaysia",Valtteri Bottas,Cadillac,,7,0,NC
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Max Verstappen,Red Bull Racing,1.0,62,25,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Charles Leclerc,Ferrari,2.0,62,18,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Kimi Antonelli,Mercedes,3.0,62,15,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Lando Norris,McLaren,4.0,62,12,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Oscar Piastri,McLaren,5.0,62,10,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Lewis Hamilton,Ferrari,6.0,62,8,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Liam Lawson,Racing Bulls,7.0,62,6,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Nico Hulkenberg,Audi,8.0,62,4,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",George Russell,Mercedes,9.0,62,2,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Isack Hadjar,Red Bull Racing,10.0,62,1,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Pierre Gasly,Alpine,11.0,61,0,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Oliver Bearman,Haas F1 Team,12.0,61,0,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Esteban Ocon,Haas F1 Team,13.0,61,0,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Carlos Sainz,Williams,14.0,61,0,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Arvid Lindblad,Racing Bulls,15.0,61,0,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Fernando Alonso,Aston Martin,16.0,61,0,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Sergio Perez,Cadillac,17.0,60,0,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Alexander Albon,Williams,18.0,59,0,DNF
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Valtteri Bottas,Cadillac,19.0,59,0,Finished
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Lance Stroll,Aston Martin,,36,0,DNF
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Franco Colapinto,Alpine,,29,0,DNF
+17,Singapore Grand Prix,"Marina Bay Street Circuit, Singapore",Gabriel Bortoleto,Audi,,7,0,DNF
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Kimi Antonelli,Mercedes,1.0,56,25,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Charles Leclerc,Ferrari,2.0,56,18,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Max Verstappen,Red Bull Racing,3.0,56,15,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Lewis Hamilton,Ferrari,4.0,56,12,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Lando Norris,McLaren,5.0,56,10,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Isack Hadjar,Red Bull Racing,6.0,56,8,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Oscar Piastri,McLaren,7.0,56,6,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",George Russell,Mercedes,8.0,56,4,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Liam Lawson,Racing Bulls,9.0,56,2,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Pierre Gasly,Alpine,10.0,56,1,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Nico Hulkenberg,Audi,11.0,56,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Arvid Lindblad,Racing Bulls,12.0,55,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Gabriel Bortoleto,Audi,13.0,55,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Esteban Ocon,Haas F1 Team,14.0,55,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Lance Stroll,Aston Martin,15.0,55,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Fernando Alonso,Aston Martin,16.0,55,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Alexander Albon,Williams,17.0,55,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Carlos Sainz,Williams,18.0,55,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Sergio Perez,Cadillac,19.0,55,0,Finished
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Valtteri Bottas,Cadillac,,48,0,DNF
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Franco Colapinto,Alpine,,35,0,DNF
+18,United States Grand Prix,"Circuit of The Americas, Austin, USA",Oliver Bearman,Haas F1 Team,,24,0,DNF
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Max Verstappen,Red Bull Racing,1.0,71,25,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Lewis Hamilton,Ferrari,2.0,71,18,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Kimi Antonelli,Mercedes,3.0,71,15,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Charles Leclerc,Ferrari,4.0,71,12,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Lando Norris,McLaren,5.0,71,10,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",George Russell,Mercedes,6.0,71,8,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Liam Lawson,Racing Bulls,7.0,71,6,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Gabriel Bortoleto,Audi,8.0,71,4,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Isack Hadjar,Red Bull Racing,9.0,71,2,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Ryo Hirakawa,Haas F1 Team,10.0,71,1,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Alexander Albon,Williams,11.0,71,0,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Carlos Sainz,Williams,12.0,71,0,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Oscar Piastri,McLaren,13.0,71,0,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Nico Hulkenberg,Audi,14.0,71,0,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Franco Colapinto,Alpine,15.0,71,0,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Sergio Perez,Cadillac,16.0,71,0,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Pierre Gasly,Alpine,17.0,71,0,Finished
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Arvid Lindblad,Racing Bulls,,58,0,DNF
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Oliver Bearman,Haas F1 Team,,47,0,DNF
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Valtteri Bottas,Cadillac,,42,0,DNF
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Lance Stroll,Aston Martin,,5,0,DNF
+19,Mexico City Grand Prix,"Autódromo Hermanos Rodríguez, Mexico City, Mexico",Fernando Alonso,Aston Martin,,5,0,DNF
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Lando Norris,McLaren,1.0,71,25,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Max Verstappen,Red Bull Racing,2.0,71,18,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Isack Hadjar,Red Bull Racing,3.0,71,15,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",George Russell,Mercedes,4.0,71,12,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Kimi Antonelli,Mercedes,5.0,71,10,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Oscar Piastri,McLaren,6.0,71,8,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Liam Lawson,Racing Bulls,7.0,71,6,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Charles Leclerc,Ferrari,8.0,71,4,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Lewis Hamilton,Ferrari,9.0,70,2,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Nico Hulkenberg,Audi,10.0,70,1,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Arvid Lindblad,Racing Bulls,11.0,70,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Fernando Alonso,Aston Martin,12.0,70,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Franco Colapinto,Alpine,13.0,70,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Pierre Gasly,Alpine,14.0,70,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Alexander Albon,Williams,15.0,70,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Gabriel Bortoleto,Audi,16.0,70,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Oliver Bearman,Haas F1 Team,17.0,70,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Sergio Perez,Cadillac,18.0,69,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Carlos Sainz,Williams,19.0,69,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Rafael Camara,Haas F1 Team,20.0,69,0,Finished
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Lance Stroll,Aston Martin,,30,0,DNF
+20,São Paulo Grand Prix,"Autódromo José Carlos Pace, São Paulo, Brazil",Valtteri Bottas,Cadillac,,0,0,DNS
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Max Verstappen,Red Bull Racing,1.0,50,25,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Lando Norris,McLaren,2.0,50,18,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Oscar Piastri,McLaren,3.0,50,15,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Kimi Antonelli,Mercedes,4.0,50,12,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Pierre Gasly,Alpine,5.0,50,10,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Franco Colapinto,Alpine,6.0,50,8,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Lewis Hamilton,Ferrari,7.0,50,6,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Carlos Sainz,Williams,8.0,50,4,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",George Russell,Mercedes,9.0,50,2,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Charles Leclerc,Ferrari,10.0,50,1,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Nico Hulkenberg,Audi,11.0,50,0,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Gabriel Bortoleto,Audi,12.0,50,0,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Oliver Bearman,Haas F1 Team,13.0,50,0,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Liam Lawson,Racing Bulls,14.0,50,0,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Isack Hadjar,Red Bull Racing,15.0,50,0,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Rafael Camara,Haas F1 Team,16.0,50,0,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Lance Stroll,Aston Martin,17.0,50,0,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Valtteri Bottas,Cadillac,18.0,50,0,Finished
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Fernando Alonso,Aston Martin,,49,0,DNF
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Arvid Lindblad,Racing Bulls,,19,0,DNF
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Sergio Perez,Cadillac,,17,0,DNF
+21,Las Vegas Grand Prix,"Las Vegas Strip Circuit, Las Vegas, USA",Alexander Albon,Williams,,0,0,DNS
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Kimi Antonelli,Mercedes,1.0,57,25,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",George Russell,Mercedes,2.0,57,18,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Oscar Piastri,McLaren,3.0,57,15,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Max Verstappen,Red Bull Racing,4.0,57,12,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Lando Norris,McLaren,5.0,57,10,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Lewis Hamilton,Ferrari,6.0,57,8,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Charles Leclerc,Ferrari,7.0,57,6,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Isack Hadjar,Red Bull Racing,8.0,57,4,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Liam Lawson,Racing Bulls,9.0,56,2,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Gabriel Bortoleto,Audi,10.0,56,1,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Oliver Bearman,Haas F1 Team,11.0,56,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Nico Hulkenberg,Audi,12.0,56,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Franco Colapinto,Alpine,13.0,56,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Pierre Gasly,Alpine,14.0,56,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Carlos Sainz,Williams,15.0,56,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Rafael Camara,Haas F1 Team,16.0,56,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Alexander Albon,Williams,17.0,55,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Sergio Perez,Cadillac,18.0,55,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Valtteri Bottas,Cadillac,19.0,54,0,Finished
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Fernando Alonso,Aston Martin,,34,0,DNF
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Lance Stroll,Aston Martin,,25,0,DNF
+22,Qatar Grand Prix,"Lusail International Circuit, Lusail, Qatar",Arvid Lindblad,Racing Bulls,,12,0,DNF
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Max Verstappen,Red Bull Racing,1.0,58,25,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Oscar Piastri,McLaren,2.0,58,18,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Kimi Antonelli,Mercedes,3.0,58,15,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",George Russell,Mercedes,4.0,58,12,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Lando Norris,McLaren,5.0,58,10,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Lewis Hamilton,Ferrari,6.0,58,8,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Charles Leclerc,Ferrari,7.0,58,6,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Isack Hadjar,Red Bull Racing,8.0,58,4,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Pierre Gasly,Alpine,9.0,58,2,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Oliver Bearman,Haas F1 Team,10.0,58,1,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Franco Colapinto,Alpine,11.0,58,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Nico Hulkenberg,Audi,12.0,58,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Liam Lawson,Racing Bulls,13.0,58,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Carlos Sainz,Williams,14.0,57,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Rafael Camara,Haas F1 Team,15.0,57,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Fernando Alonso,Aston Martin,16.0,57,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Alexander Albon,Williams,17.0,57,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Lance Stroll,Aston Martin,18.0,57,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Sergio Perez,Cadillac,19.0,56,0,Finished
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Gabriel Bortoleto,Audi,,36,0,DNF
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Valtteri Bottas,Cadillac,,23,0,DNF
+23,Abu Dhabi Grand Prix,"Yas Marina Circuit, Yas Marina, UAE",Arvid Lindblad,Racing Bulls,,0,0,DNF

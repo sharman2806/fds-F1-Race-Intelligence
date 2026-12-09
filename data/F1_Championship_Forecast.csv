@@ -1,0 +1,23 @@
+projected_position,current_position,driver_name,current_points,wins,podiums,races_completed,sprint_points,sprint_wins,projected_gp_points,predicted_wins,predicted_podiums,predicted_races,projected_sprint_points,final_projected_points,projected_total_wins,projected_total_podiums
+1,1,Andrea Kimi Antonelli,302.0,8,12,15,26,1,102.0,0,2,8,5.2,409.2,8,14
+2,2,George Russell,236.0,3,8,15,34,3,95.0,0,1,8,6.8,337.8,3,9
+3,4,Lando Norris,186.0,2,5,15,32,1,90.0,0,0,8,6.4,282.4,2,5
+4,6,Max Verstappen,163.0,0,7,15,12,0,108.0,0,4,8,2.4,273.4,0,11
+5,3,Lewis Hamilton,199.0,1,5,15,20,0,58.0,0,0,8,4.0,261.0,1,5
+6,5,Charles Leclerc,179.0,1,4,15,28,0,62.0,0,0,8,5.6,246.6,1,4
+7,7,Oscar Piastri,120.0,0,2,15,21,0,70.0,0,0,8,4.2,194.2,0,2
+8,8,Isack Hadjar,86.0,0,2,12,0,0,62.0,0,0,8,0.0,148.0,0,2
+9,9,Liam Lawson,59.0,0,0,15,3,0,0.0,0,0,8,0.6,59.6,0,0
+10,11,Arvid Lindblad,37.0,0,0,15,1,0,14.0,0,0,8,0.2,51.2,0,0
+11,10,Pierre Gasly,41.0,0,0,15,2,0,0.0,0,0,8,0.4,41.4,0,0
+12,12,Franco Colapinto,27.0,0,0,15,0,0,0.0,0,0,8,0.0,27.0,0,0
+13,13,Oliver Bearman,20.0,0,0,15,1,0,0.0,0,0,8,0.2,20.2,0,0
+14,14,Gabriel Bortoleto,10.0,0,0,15,0,0,0.0,0,0,8,0.0,10.0,0,0
+15,17,Nico Hülkenberg,7.0,0,0,15,0,0,1.0,0,0,8,0.0,8.0,0,0
+16,15,Carlos Sainz,7.0,0,0,15,0,0,0.0,0,0,8,0.0,7.0,0,0
+17,16,Esteban Ocon,7.0,0,0,15,0,0,0.0,0,0,8,0.0,7.0,0,0
+18,18,Alexander Albon,5.0,0,0,15,0,0,0.0,0,0,8,0.0,5.0,0,0
+19,19,Fernando Alonso,3.0,0,0,15,0,0,0.0,0,0,8,0.0,3.0,0,0
+20,20,Lance Stroll,0.0,0,0,15,0,0,0.0,0,0,8,0.0,0.0,0,0
+21,21,Sergio Pérez,0.0,0,0,15,0,0,0.0,0,0,8,0.0,0.0,0,0
+22,22,Valtteri Bottas,0.0,0,0,15,0,0,0.0,0,0,8,0.0,0.0,0,0
