@@ -116,11 +116,25 @@ def dark_fig(fig, height=400):
     return fig
 
 
+
 def show_table(df, height=None):
     if df.empty:
         st.info("No data is available for this view yet.")
     else:
-        st.dataframe(df, use_container_width=True, hide_index=True, height=height)
+        if height is None:
+            st.dataframe(
+                df,
+                use_container_width=True,
+                hide_index=True
+            )
+        else:
+            st.dataframe(
+                df,
+                use_container_width=True,
+                hide_index=True,
+                height=height
+            )
+
 
 
 def softmax_win_likelihood(predicted_positions):
