@@ -1,9 +1,0 @@
-round,predicted_winner,actual_winner,winner_correct,actual_top10_count,top10_overlap,top10_accuracy_percent
-16,Max Verstappen,Max Verstappen,True,10,8,80.0
-17,Andrea Kimi Antonelli,Max Verstappen,False,10,9,90.0
-18,Andrea Kimi Antonelli,Kimi Antonelli,True,10,8,80.0
-19,Max Verstappen,Max Verstappen,True,10,7,70.0
-20,Andrea Kimi Antonelli,Lando Norris,False,10,8,80.0
-21,Max Verstappen,Max Verstappen,True,10,7,70.0
-22,Max Verstappen,Kimi Antonelli,False,10,8,80.0
-23,Max Verstappen,Max Verstappen,True,10,8,80.0
