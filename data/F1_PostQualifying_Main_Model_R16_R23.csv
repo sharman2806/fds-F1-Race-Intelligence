@@ -1,0 +1,177 @@
+model,round,name,driverId,driver_name,qualifying_position,grid,predicted_position,predicted_rank
+Post-Qualifying Model,16,Bahrain Grand Prix,830,Max Verstappen,1.0,1.0,1.8669098500503822,1
+Post-Qualifying Model,16,Bahrain Grand Prix,863,Andrea Kimi Antonelli,4.0,4.0,3.9720413213504395,2
+Post-Qualifying Model,16,Bahrain Grand Prix,1,Lewis Hamilton,2.0,2.0,4.435164909227238,3
+Post-Qualifying Model,16,Bahrain Grand Prix,872,Isack Hadjar,3.0,3.0,5.0641011741960495,4
+Post-Qualifying Model,16,Bahrain Grand Prix,846,Lando Norris,6.0,6.0,5.2541574720008555,5
+Post-Qualifying Model,16,Bahrain Grand Prix,847,George Russell,8.0,8.0,6.647235845853498,6
+Post-Qualifying Model,16,Bahrain Grand Prix,844,Charles Leclerc,5.0,5.0,6.887804222533953,7
+Post-Qualifying Model,16,Bahrain Grand Prix,857,Oscar Piastri,7.0,7.0,6.999900483605201,8
+Post-Qualifying Model,16,Bahrain Grand Prix,866,Gabriel Bortoleto,10.0,10.0,9.2958572744219,9
+Post-Qualifying Model,16,Bahrain Grand Prix,842,Pierre Gasly,9.0,9.0,9.875117581243446,10
+Post-Qualifying Model,16,Bahrain Grand Prix,859,Liam Lawson,11.0,11.0,10.85215804549062,11
+Post-Qualifying Model,16,Bahrain Grand Prix,832,Carlos Sainz,13.0,13.0,11.74728731211052,12
+Post-Qualifying Model,16,Bahrain Grand Prix,861,Franco Colapinto,15.0,15.0,12.0974177843715,13
+Post-Qualifying Model,16,Bahrain Grand Prix,4,Fernando Alonso,12.0,12.0,12.116460031951098,14
+Post-Qualifying Model,16,Bahrain Grand Prix,876,Arvid Lindblad,16.0,16.0,12.285593910126574,15
+Post-Qualifying Model,16,Bahrain Grand Prix,840,Lance Stroll,14.0,14.0,13.190896306124015,16
+Post-Qualifying Model,16,Bahrain Grand Prix,839,Esteban Ocon,19.0,19.0,13.193195002678234,17
+Post-Qualifying Model,16,Bahrain Grand Prix,807,Nico Hülkenberg,17.0,17.0,13.392211609928149,18
+Post-Qualifying Model,16,Bahrain Grand Prix,860,Oliver Bearman,18.0,18.0,15.384714525903386,19
+Post-Qualifying Model,16,Bahrain Grand Prix,815,Sergio Pérez,22.0,22.0,15.714643546978266,20
+Post-Qualifying Model,16,Bahrain Grand Prix,848,Alexander Albon,20.0,20.0,15.971062580348631,21
+Post-Qualifying Model,16,Bahrain Grand Prix,822,Valtteri Bottas,21.0,21.0,16.735150659991962,22
+Post-Qualifying Model,17,Singapore Grand Prix,830,Max Verstappen,1.0,1.0,1.802735876578034,1
+Post-Qualifying Model,17,Singapore Grand Prix,846,Lando Norris,5.0,5.0,3.890585721463117,2
+Post-Qualifying Model,17,Singapore Grand Prix,863,Andrea Kimi Antonelli,4.0,4.0,3.9722250844297644,3
+Post-Qualifying Model,17,Singapore Grand Prix,844,Charles Leclerc,2.0,2.0,4.261194430438282,4
+Post-Qualifying Model,17,Singapore Grand Prix,847,George Russell,6.0,6.0,5.13871214225324,5
+Post-Qualifying Model,17,Singapore Grand Prix,1,Lewis Hamilton,3.0,3.0,5.592233951102796,6
+Post-Qualifying Model,17,Singapore Grand Prix,857,Oscar Piastri,7.0,7.0,6.5345292471117205,7
+Post-Qualifying Model,17,Singapore Grand Prix,876,Arvid Lindblad,10.0,10.0,8.909208279103044,8
+Post-Qualifying Model,17,Singapore Grand Prix,872,Isack Hadjar,22.0,22.0,8.982586791797742,9
+Post-Qualifying Model,17,Singapore Grand Prix,859,Liam Lawson,9.0,9.0,9.035105494728096,10
+Post-Qualifying Model,17,Singapore Grand Prix,842,Pierre Gasly,8.0,8.0,9.79643281219249,11
+Post-Qualifying Model,17,Singapore Grand Prix,807,Nico Hülkenberg,11.0,11.0,11.440364726685155,12
+Post-Qualifying Model,17,Singapore Grand Prix,860,Oliver Bearman,12.0,12.0,11.673214735848966,13
+Post-Qualifying Model,17,Singapore Grand Prix,839,Esteban Ocon,13.0,13.0,11.683397729627316,14
+Post-Qualifying Model,17,Singapore Grand Prix,832,Carlos Sainz,14.0,14.0,12.371527505131455,15
+Post-Qualifying Model,17,Singapore Grand Prix,866,Gabriel Bortoleto,15.0,15.0,12.78890854073766,16
+Post-Qualifying Model,17,Singapore Grand Prix,861,Franco Colapinto,16.0,16.0,12.857744818569033,17
+Post-Qualifying Model,17,Singapore Grand Prix,840,Lance Stroll,19.0,19.0,15.153994196122389,18
+Post-Qualifying Model,17,Singapore Grand Prix,4,Fernando Alonso,17.0,17.0,15.167578373966565,19
+Post-Qualifying Model,17,Singapore Grand Prix,848,Alexander Albon,18.0,18.0,15.767431737098638,20
+Post-Qualifying Model,17,Singapore Grand Prix,815,Sergio Pérez,20.0,20.0,15.930338175310796,21
+Post-Qualifying Model,17,Singapore Grand Prix,822,Valtteri Bottas,21.0,21.0,17.028123223175836,22
+Post-Qualifying Model,18,United States Grand Prix,863,Andrea Kimi Antonelli,1.0,1.0,2.9164762734405176,1
+Post-Qualifying Model,18,United States Grand Prix,830,Max Verstappen,2.0,2.0,3.145764481891507,2
+Post-Qualifying Model,18,United States Grand Prix,872,Isack Hadjar,3.0,3.0,5.0717215482892755,3
+Post-Qualifying Model,18,United States Grand Prix,1,Lewis Hamilton,5.0,5.0,5.372694593930931,4
+Post-Qualifying Model,18,United States Grand Prix,847,George Russell,6.0,6.0,5.455704488515284,5
+Post-Qualifying Model,18,United States Grand Prix,844,Charles Leclerc,4.0,4.0,5.8084919962252854,6
+Post-Qualifying Model,18,United States Grand Prix,846,Lando Norris,8.0,8.0,6.139764820662653,7
+Post-Qualifying Model,18,United States Grand Prix,857,Oscar Piastri,7.0,7.0,6.645719143191114,8
+Post-Qualifying Model,18,United States Grand Prix,876,Arvid Lindblad,9.0,9.0,8.686490715692983,9
+Post-Qualifying Model,18,United States Grand Prix,859,Liam Lawson,10.0,10.0,8.906476194249196,10
+Post-Qualifying Model,18,United States Grand Prix,842,Pierre Gasly,11.0,11.0,11.18212531147066,11
+Post-Qualifying Model,18,United States Grand Prix,807,Nico Hülkenberg,12.0,12.0,11.373920679610348,12
+Post-Qualifying Model,18,United States Grand Prix,861,Franco Colapinto,14.0,14.0,12.163829811681223,13
+Post-Qualifying Model,18,United States Grand Prix,866,Gabriel Bortoleto,13.0,13.0,12.890734477241136,14
+Post-Qualifying Model,18,United States Grand Prix,839,Esteban Ocon,17.0,17.0,13.368999734596557,15
+Post-Qualifying Model,18,United States Grand Prix,4,Fernando Alonso,15.0,15.0,14.154980344931753,16
+Post-Qualifying Model,18,United States Grand Prix,860,Oliver Bearman,16.0,16.0,14.22849565992173,17
+Post-Qualifying Model,18,United States Grand Prix,832,Carlos Sainz,19.0,19.0,15.190902141841073,18
+Post-Qualifying Model,18,United States Grand Prix,840,Lance Stroll,18.0,18.0,15.2032563435747,19
+Post-Qualifying Model,18,United States Grand Prix,815,Sergio Pérez,21.0,21.0,15.809570233581423,20
+Post-Qualifying Model,18,United States Grand Prix,848,Alexander Albon,20.0,20.0,15.92425091318761,21
+Post-Qualifying Model,18,United States Grand Prix,822,Valtteri Bottas,22.0,22.0,16.85686637844104,22
+Post-Qualifying Model,19,Mexico City Grand Prix,1,Lewis Hamilton,1.0,1.0,3.1780097308283577,1
+Post-Qualifying Model,19,Mexico City Grand Prix,847,George Russell,2.0,2.0,3.2982078172257046,2
+Post-Qualifying Model,19,Mexico City Grand Prix,830,Max Verstappen,4.0,4.0,3.4001525741869187,3
+Post-Qualifying Model,19,Mexico City Grand Prix,863,Andrea Kimi Antonelli,5.0,5.0,4.191070567552223,4
+Post-Qualifying Model,19,Mexico City Grand Prix,846,Lando Norris,6.0,6.0,5.421735560606661,5
+Post-Qualifying Model,19,Mexico City Grand Prix,844,Charles Leclerc,3.0,3.0,5.4831381828076164,6
+Post-Qualifying Model,19,Mexico City Grand Prix,872,Isack Hadjar,7.0,7.0,6.278013141722141,7
+Post-Qualifying Model,19,Mexico City Grand Prix,876,Arvid Lindblad,8.0,8.0,8.530220105980824,8
+Post-Qualifying Model,19,Mexico City Grand Prix,857,Oscar Piastri,12.0,12.0,9.396635116485555,9
+Post-Qualifying Model,19,Mexico City Grand Prix,807,Nico Hülkenberg,10.0,10.0,9.762433612833386,10
+Post-Qualifying Model,19,Mexico City Grand Prix,861,Franco Colapinto,11.0,11.0,10.012032275978374,11
+Post-Qualifying Model,19,Mexico City Grand Prix,839,Esteban Ocon,,,10.071202376639581,12
+Post-Qualifying Model,19,Mexico City Grand Prix,842,Pierre Gasly,9.0,9.0,10.494746553660173,13
+Post-Qualifying Model,19,Mexico City Grand Prix,860,Oliver Bearman,14.0,14.0,12.453043330934799,14
+Post-Qualifying Model,19,Mexico City Grand Prix,866,Gabriel Bortoleto,13.0,13.0,12.47464767954211,15
+Post-Qualifying Model,19,Mexico City Grand Prix,832,Carlos Sainz,15.0,15.0,12.91456712964008,16
+Post-Qualifying Model,19,Mexico City Grand Prix,859,Liam Lawson,22.0,22.0,13.230795993600411,17
+Post-Qualifying Model,19,Mexico City Grand Prix,840,Lance Stroll,19.0,19.0,15.253537902701853,18
+Post-Qualifying Model,19,Mexico City Grand Prix,848,Alexander Albon,16.0,16.0,15.262270521909317,19
+Post-Qualifying Model,19,Mexico City Grand Prix,4,Fernando Alonso,17.0,17.0,15.269936841559648,20
+Post-Qualifying Model,19,Mexico City Grand Prix,815,Sergio Pérez,20.0,20.0,16.010887197205513,21
+Post-Qualifying Model,19,Mexico City Grand Prix,822,Valtteri Bottas,21.0,21.0,16.71907184889651,22
+Post-Qualifying Model,20,São Paulo Grand Prix,846,Lando Norris,1.0,1.0,1.6915175012275427,1
+Post-Qualifying Model,20,São Paulo Grand Prix,847,George Russell,2.0,2.0,3.473549038996031,2
+Post-Qualifying Model,20,São Paulo Grand Prix,863,Andrea Kimi Antonelli,3.0,3.0,3.685266747874798,3
+Post-Qualifying Model,20,São Paulo Grand Prix,830,Max Verstappen,16.0,16.0,5.374204797338308,4
+Post-Qualifying Model,20,São Paulo Grand Prix,844,Charles Leclerc,4.0,4.0,6.509631295041653,5
+Post-Qualifying Model,20,São Paulo Grand Prix,872,Isack Hadjar,7.0,7.0,6.518065380819526,6
+Post-Qualifying Model,20,São Paulo Grand Prix,859,Liam Lawson,5.0,5.0,6.600629233682195,7
+Post-Qualifying Model,20,São Paulo Grand Prix,807,Nico Hülkenberg,6.0,6.0,7.127509729170244,8
+Post-Qualifying Model,20,São Paulo Grand Prix,1,Lewis Hamilton,11.0,11.0,8.558763727336377,9
+Post-Qualifying Model,20,São Paulo Grand Prix,857,Oscar Piastri,12.0,12.0,9.261476924647214,10
+Post-Qualifying Model,20,São Paulo Grand Prix,860,Oliver Bearman,8.0,8.0,10.051143629349626,11
+Post-Qualifying Model,20,São Paulo Grand Prix,848,Alexander Albon,10.0,10.0,10.935223658748866,12
+Post-Qualifying Model,20,São Paulo Grand Prix,4,Fernando Alonso,9.0,9.0,11.183784124832881,13
+Post-Qualifying Model,20,São Paulo Grand Prix,839,Esteban Ocon,13.0,13.0,11.782351933814859,14
+Post-Qualifying Model,20,São Paulo Grand Prix,876,Arvid Lindblad,14.0,14.0,11.912178718525809,15
+Post-Qualifying Model,20,São Paulo Grand Prix,832,Carlos Sainz,15.0,15.0,12.479414129216442,16
+Post-Qualifying Model,20,São Paulo Grand Prix,861,Franco Colapinto,17.0,17.0,13.242461756929913,17
+Post-Qualifying Model,20,São Paulo Grand Prix,866,Gabriel Bortoleto,22.0,22.0,13.329917998157605,18
+Post-Qualifying Model,20,São Paulo Grand Prix,842,Pierre Gasly,18.0,18.0,13.819425329339511,19
+Post-Qualifying Model,20,São Paulo Grand Prix,840,Lance Stroll,19.0,19.0,15.50453081793997,20
+Post-Qualifying Model,20,São Paulo Grand Prix,815,Sergio Pérez,21.0,21.0,15.927323251962537,21
+Post-Qualifying Model,20,São Paulo Grand Prix,822,Valtteri Bottas,20.0,20.0,16.4682425729523,22
+Post-Qualifying Model,21,Las Vegas Grand Prix,830,Max Verstappen,2.0,2.0,3.125449401111412,1
+Post-Qualifying Model,21,Las Vegas Grand Prix,863,Andrea Kimi Antonelli,1.0,1.0,3.195146080972169,2
+Post-Qualifying Model,21,Las Vegas Grand Prix,847,George Russell,3.0,3.0,3.7372834709911036,3
+Post-Qualifying Model,21,Las Vegas Grand Prix,846,Lando Norris,4.0,4.0,4.143555402231327,4
+Post-Qualifying Model,21,Las Vegas Grand Prix,872,Isack Hadjar,5.0,5.0,5.584036235579817,5
+Post-Qualifying Model,21,Las Vegas Grand Prix,857,Oscar Piastri,7.0,7.0,6.931292590324859,6
+Post-Qualifying Model,21,Las Vegas Grand Prix,844,Charles Leclerc,11.0,11.0,7.823646767766116,7
+Post-Qualifying Model,21,Las Vegas Grand Prix,1,Lewis Hamilton,12.0,12.0,7.970808876638839,8
+Post-Qualifying Model,21,Las Vegas Grand Prix,876,Arvid Lindblad,6.0,6.0,8.101243796152284,9
+Post-Qualifying Model,21,Las Vegas Grand Prix,859,Liam Lawson,8.0,8.0,8.68280487000584,10
+Post-Qualifying Model,21,Las Vegas Grand Prix,861,Franco Colapinto,10.0,10.0,9.830476581976537,11
+Post-Qualifying Model,21,Las Vegas Grand Prix,842,Pierre Gasly,9.0,9.0,9.879799310302959,12
+Post-Qualifying Model,21,Las Vegas Grand Prix,807,Nico Hülkenberg,13.0,13.0,11.765572441346489,13
+Post-Qualifying Model,21,Las Vegas Grand Prix,866,Gabriel Bortoleto,15.0,15.0,12.346703245323786,14
+Post-Qualifying Model,21,Las Vegas Grand Prix,832,Carlos Sainz,14.0,14.0,12.464047388750814,15
+Post-Qualifying Model,21,Las Vegas Grand Prix,839,Esteban Ocon,17.0,17.0,13.18219557609424,16
+Post-Qualifying Model,21,Las Vegas Grand Prix,848,Alexander Albon,16.0,16.0,14.631897455756498,17
+Post-Qualifying Model,21,Las Vegas Grand Prix,840,Lance Stroll,20.0,20.0,15.131810405359927,18
+Post-Qualifying Model,21,Las Vegas Grand Prix,860,Oliver Bearman,22.0,22.0,15.192049936777263,19
+Post-Qualifying Model,21,Las Vegas Grand Prix,815,Sergio Pérez,18.0,18.0,15.373361948875694,20
+Post-Qualifying Model,21,Las Vegas Grand Prix,4,Fernando Alonso,19.0,19.0,15.581529228566838,21
+Post-Qualifying Model,21,Las Vegas Grand Prix,822,Valtteri Bottas,21.0,21.0,16.487583359287278,22
+Post-Qualifying Model,22,Qatar Grand Prix,847,George Russell,1.0,1.0,1.774724792503101,1
+Post-Qualifying Model,22,Qatar Grand Prix,863,Andrea Kimi Antonelli,2.0,2.0,3.672036603238484,2
+Post-Qualifying Model,22,Qatar Grand Prix,846,Lando Norris,3.0,3.0,3.956536753656248,3
+Post-Qualifying Model,22,Qatar Grand Prix,830,Max Verstappen,6.0,6.0,4.549332484307601,4
+Post-Qualifying Model,22,Qatar Grand Prix,857,Oscar Piastri,4.0,4.0,4.621837475543744,5
+Post-Qualifying Model,22,Qatar Grand Prix,872,Isack Hadjar,5.0,5.0,5.6301135821629895,6
+Post-Qualifying Model,22,Qatar Grand Prix,1,Lewis Hamilton,9.0,9.0,7.712066040219574,7
+Post-Qualifying Model,22,Qatar Grand Prix,844,Charles Leclerc,7.0,7.0,7.893614747484486,8
+Post-Qualifying Model,22,Qatar Grand Prix,876,Arvid Lindblad,8.0,8.0,8.45736229489335,9
+Post-Qualifying Model,22,Qatar Grand Prix,859,Liam Lawson,10.0,10.0,8.995166780029704,10
+Post-Qualifying Model,22,Qatar Grand Prix,842,Pierre Gasly,12.0,12.0,10.949750445211286,11
+Post-Qualifying Model,22,Qatar Grand Prix,860,Oliver Bearman,11.0,11.0,11.494165700297163,12
+Post-Qualifying Model,22,Qatar Grand Prix,861,Franco Colapinto,14.0,14.0,11.775119108805754,13
+Post-Qualifying Model,22,Qatar Grand Prix,839,Esteban Ocon,15.0,15.0,11.869965395585606,14
+Post-Qualifying Model,22,Qatar Grand Prix,807,Nico Hülkenberg,16.0,16.0,12.164691253200084,15
+Post-Qualifying Model,22,Qatar Grand Prix,866,Gabriel Bortoleto,13.0,13.0,12.325064659673501,16
+Post-Qualifying Model,22,Qatar Grand Prix,832,Carlos Sainz,17.0,17.0,14.477896654087608,17
+Post-Qualifying Model,22,Qatar Grand Prix,848,Alexander Albon,18.0,18.0,15.215283393998664,18
+Post-Qualifying Model,22,Qatar Grand Prix,4,Fernando Alonso,19.0,19.0,15.2440392579401,19
+Post-Qualifying Model,22,Qatar Grand Prix,840,Lance Stroll,20.0,20.0,15.266058091118806,20
+Post-Qualifying Model,22,Qatar Grand Prix,815,Sergio Pérez,22.0,22.0,15.502699575100468,21
+Post-Qualifying Model,22,Qatar Grand Prix,822,Valtteri Bottas,21.0,21.0,16.47461538722952,22
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,830,Max Verstappen,4.0,4.0,4.115969921464365,1
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,847,George Russell,3.0,3.0,4.134730096911416,2
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,863,Andrea Kimi Antonelli,2.0,2.0,4.317593262893606,3
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,872,Isack Hadjar,1.0,1.0,4.395044934731207,4
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,857,Oscar Piastri,5.0,5.0,5.411808527301034,5
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,846,Lando Norris,7.0,7.0,6.066280158824664,6
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,1,Lewis Hamilton,6.0,6.0,6.8363076716222535,7
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,844,Charles Leclerc,8.0,8.0,7.867165238130172,8
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,876,Arvid Lindblad,9.0,9.0,8.6533666147355,9
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,859,Liam Lawson,10.0,10.0,9.531866294165354,10
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,842,Pierre Gasly,11.0,11.0,10.984498170071268,11
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,807,Nico Hülkenberg,12.0,12.0,11.611554530882222,12
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,861,Franco Colapinto,13.0,13.0,12.38810763521687,13
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,832,Carlos Sainz,15.0,15.0,12.437493890700528,14
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,860,Oliver Bearman,14.0,14.0,12.496620194226203,15
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,866,Gabriel Bortoleto,16.0,16.0,12.666550001599802,16
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,839,Esteban Ocon,18.0,18.0,13.225173764849673,17
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,840,Lance Stroll,20.0,20.0,15.13896243459697,18
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,848,Alexander Albon,17.0,17.0,15.18856407497633,19
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,815,Sergio Pérez,22.0,22.0,15.723576459200391,20
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,4,Fernando Alonso,19.0,19.0,15.763133448231377,21
+Post-Qualifying Model,23,Abu Dhabi Grand Prix,822,Valtteri Bottas,21.0,21.0,16.46442283749531,22
