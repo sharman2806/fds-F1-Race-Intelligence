@@ -1,2 +1,0 @@
-model,races_evaluated,winner_correct,winner_accuracy_percent,top10_correct_drivers,actual_top10_slots,top10_accuracy_percent,matched_classified_drivers,MAE_raw_position,RMSE_raw_position,R2_raw_position
-Post-Qualifying Random Forest,8,5,62.5,63,80,78.75,146,2.5027023040476353,3.234221401349812,0.647263433969901
